@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ConsumeAPI/ConsumeAPI.csproj" />
+  <Project Path="MauiApiCTITL2026001/MauiApiCTITL2026001.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="Test/Test.csproj" />
+</Solution>
